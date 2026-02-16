@@ -1,0 +1,98 @@
+/* stylelint-disable */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here.
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+    /* Medical Blue & White Theme - Professional Healthcare Colors */
+    --background: 210 40% 98%;
+    --foreground: 215 25% 15%;
+    --card: 0 0% 100%;
+    --card-foreground: 215 25% 15%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 25% 15%;
+    --primary: 210 85% 45%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 195 75% 92%;
+    --secondary-foreground: 215 25% 15%;
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 15% 50%;
+    --accent: 195 75% 88%;
+    --accent-foreground: 215 25% 15%;
+    --destructive: 0 85% 55%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 210 30% 88%;
+    --input: 210 30% 88%;
+    --ring: 210 85% 45%;
+    --success: 145 65% 45%;
+    --warning: 35 90% 55%;
+    --info: 210 85% 60%;
+    --chart-1: 210 85% 45%;
+    --chart-2: 145 65% 45%;
+    --chart-3: 35 90% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 0 85% 55%;
+    --sidebar-background: 210 50% 97%;
+    --sidebar-foreground: 215 25% 20%;
+    --sidebar-primary: 210 85% 45%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 195 75% 92%;
+    --sidebar-accent-foreground: 215 25% 15%;
+    --sidebar-border: 210 30% 90%;
+    --sidebar-ring: 210 85% 45%;
+  }
+
+  .dark {
+    --background: 215 30% 8%;
+    --foreground: 210 40% 95%;
+    --card: 215 28% 12%;
+    --card-foreground: 210 40% 95%;
+    --popover: 215 28% 12%;
+    --popover-foreground: 210 40% 95%;
+    --primary: 210 85% 55%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 215 25% 18%;
+    --secondary-foreground: 210 40% 95%;
+    --muted: 215 25% 16%;
+    --muted-foreground: 215 15% 60%;
+    --accent: 215 25% 20%;
+    --accent-foreground: 210 40% 95%;
+    --destructive: 0 75% 50%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 215 25% 20%;
+    --input: 215 25% 20%;
+    --ring: 210 85% 55%;
+    --success: 145 60% 50%;
+    --warning: 35 85% 60%;
+    --info: 210 85% 65%;
+    --chart-1: 210 85% 55%;
+    --chart-2: 145 60% 50%;
+    --chart-3: 35 85% 60%;
+    --chart-4: 280 65% 65%;
+    --chart-5: 0 75% 60%;
+    --sidebar-background: 215 30% 10%;
+    --sidebar-foreground: 210 40% 90%;
+    --sidebar-primary: 210 85% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 215 25% 18%;
+    --sidebar-accent-foreground: 210 40% 95%;
+    --sidebar-border: 215 25% 18%;
+    --sidebar-ring: 210 85% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
